@@ -1,6 +1,6 @@
 ---
 name: Saber Hayat Khan
-github: saberhayat
+github: saberhayatkhan
 id: "41106"
 semester: 6
 department: Computer Science
